@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Build outputs
+dist/
+tmp/
+out/
+build/
+.next/
+.nuxt/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environments and local configs
+.env
+.env.local
+.env.*.local
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local Antigravity CLI workspace state
+.antigravitycli/state/
+.antigravitycli/cache/
+.gemini/
