@@ -1,33 +1,41 @@
-# Dependency directories
-node_modules/
-jspm_packages/
-web_modules/
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# Build outputs
-dist/
-tmp/
-out/
-build/
-.next/
-.nuxt/
-.cache/
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# OS files
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
 .DS_Store
-Thumbs.db
+*.pem
 
-# Environments and local configs
-.env
-.env.local
-.env.*.local
-*.local
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
 
-# Local Antigravity CLI workspace state
-.antigravitycli/state/
-.antigravitycli/cache/
-.gemini/
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
